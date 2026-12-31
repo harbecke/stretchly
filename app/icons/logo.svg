@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo source. Reshape the path "spine", then run ./icons.sh in this folder. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 100 100">
+  <!-- 16:9, like a display -->
+  <clipPath id="screen"><path d="M 22,22.44 H 78 C 92.7,22.44 99,28.74 99,43.44 V 56.56 C 99,71.26 92.7,77.56 78,77.56 H 22 C 7.3,77.56 1,71.26 1,56.56 V 43.44 C 1,28.74 7.3,22.44 22,22.44 Z"/></clipPath>
+  <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+    <rect width="100" height="100" fill="#fff"/>
+    <!-- posture line: a subtle neck bend above a long back -->
+    <path id="spine" fill="none" stroke="#000" stroke-width="7"
+          d="M 50.00,20.75 C 46.62,27.50 47.75,33.12 51.69,38.75 C 58.44,48.31 57.88,66.31 48.31,79.25"/>
+  </mask>
+  <g mask="url(#gap)">
+    <g clip-path="url(#screen)">
+      <rect width="100" height="100" fill="#4a4a4a"/>
+      <!-- left shape: the same curve, closed around the left side -->
+      <path fill="#9a9a9a"
+            d="M 50.00,20.75 C 46.62,27.50 47.75,33.12 51.69,38.75 C 58.44,48.31 57.88,66.31 48.31,79.25 L -2,79.25 L -2,20.75 Z"/>
+    </g>
+  </g>
+</svg>

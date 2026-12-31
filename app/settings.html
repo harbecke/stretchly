@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+    <title>Stretchly settings</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <form>
+      <label>Work minutes
+        <input name="workMinutes" type="number" min="0.1" max="1440" step="any" required>
+      </label>
+      <label>Break minutes
+        <input name="breakMinutes" type="number" min="0.1" max="1440" step="any" required>
+      </label>
+      <p>Being away from the screen for one break length resets the timer.</p>
+      <button type="submit">Save</button>
+      <output></output>
+    </form>
+  </body>
+  <script type="module" src="settings-renderer.js"></script>
+</html>
